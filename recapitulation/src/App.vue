@@ -1,4 +1,5 @@
 <script>
+import Senior from './components/Senior.vue'
 export default {
   data() {
     return {
@@ -34,6 +35,8 @@ export default {
     <p>Année de naissance : {{ anneeNaissance }}</p>
     <input type="range" v-model="anneeSelectionnee" max="2064" min="1999"></input>
     <p>Âge de {{ prenom }} {{ nom }} en {{ anneeSelectionnee }} est {{ ageSelectionne }}</p>
+
+    <Senior />
   </div>
 
 
